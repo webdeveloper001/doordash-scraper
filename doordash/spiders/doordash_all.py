@@ -1,3 +1,5 @@
+import utils.transport
+import utils.session
 import requests
 import csv
 from requests.auth import AuthBase
